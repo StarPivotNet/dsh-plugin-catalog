@@ -40,12 +40,12 @@
     },
     {
       "name": "dsh-mnemon",
-      "version": "0.5.64",
+      "version": "0.5.65",
       "title": "Mnemon memory",
       "description": "Local three-tier memory with a sidebar workbench. Requires the Mnemon CLI on the machine.",
       "homepage": "https://github.com/omdsh-dev/dsh-mnemon",
       "kind": "bundle",
-      "updatedAt": "2026-12-08T18:38:21.472Z"
+      "updatedAt": "2026-12-09T18:22:09.739Z"
     },
     {
       "name": "@starpivot/dsh-session-import",
