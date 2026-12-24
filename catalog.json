@@ -166,12 +166,12 @@
     },
     {
       "name": "dsh-notify-me",
-      "version": "1.28.16",
+      "version": "1.28.18",
       "title": "Notify me",
       "description": "Desktop notifications, sounds and a tab-title marker when the agent needs your input or a reply finishes in the background.",
       "homepage": "https://github.com/chromoany/dsh-notify-me",
       "kind": "bundle",
-      "updatedAt": "2026-12-22T14:20:02.483Z"
+      "updatedAt": "2026-12-24T15:08:19.583Z"
     }
   ]
 }
