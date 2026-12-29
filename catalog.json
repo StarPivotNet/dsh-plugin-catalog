@@ -40,12 +40,12 @@
     },
     {
       "name": "dsh-mnemon",
-      "version": "1.0.9",
+      "version": "1.0.10",
       "title": "Mnemon memory",
       "description": "Local three-tier memory with a sidebar workbench. Requires the Mnemon CLI on the machine.",
       "homepage": "https://github.com/omdsh-dev/dsh-mnemon",
       "kind": "bundle",
-      "updatedAt": "2026-12-28T18:40:20.935Z"
+      "updatedAt": "2026-12-29T13:41:18.277Z"
     },
     {
       "name": "@starpivot/dsh-session-import",
@@ -166,12 +166,12 @@
     },
     {
       "name": "dsh-notify-me",
-      "version": "1.28.20",
+      "version": "1.28.21",
       "title": "Notify me",
       "description": "Desktop notifications, sounds and a tab-title marker when the agent needs your input or a reply finishes in the background.",
       "homepage": "https://github.com/chromoany/dsh-notify-me",
       "kind": "bundle",
-      "updatedAt": "2026-12-29T04:29:19.375Z"
+      "updatedAt": "2026-12-29T14:49:24.580Z"
     }
   ]
 }
